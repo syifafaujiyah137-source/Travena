@@ -100,12 +100,7 @@ smart-travel-planner-d20/
 │   └── pull_request_template.md
 │
 ├── docs/
-│   ├── GITHUB.md
-│   ├── OOA.md
-│   ├── OOD.md
-│   ├── PEMBAGIAN_TUGAS.md
-│   ├── PENGUJIAN.md
-│   └── PENGUMPULAN.md
+│   └── DIAGRAM.md
 │
 ├── src/
 │   └── main/
@@ -277,7 +272,7 @@ Contoh perhitungan anggaran:
 
 Data katalog destinasi yang digunakan merupakan data simulasi, bukan data real-time dari layanan eksternal.
 
-**Penyimpanan Data:**
+### Penyimpanan Data
 
 Data itinerary disimpan secara lokal menggunakan format `.properties` pada folder `data-local/`. Data ini dapat dibuka kembali menggunakan ID perjalanan.
 
@@ -287,16 +282,23 @@ Folder `data-local/` dan `target/` tidak disertakan dalam version control karena
 
 ## 📚 Dokumentasi
 
-Dokumentasi pengembangan project tersedia dalam folder `docs/`.
+Dokumentasi perancangan dan pemodelan sistem TRAVENA tersedia dalam folder `docs/`.
 
-| File | Isi Dokumentasi |
-|---|---|
-| [OOA.md](docs/OOA.md) | Object Oriented Analysis dan kebutuhan sistem |
-| [OOD.md](docs/OOD.md) | Object Oriented Design, rancangan class dan interaksi sistem |
-| [PEMBAGIAN_TUGAS.md](docs/PEMBAGIAN_TUGAS.md) | Pembagian pekerjaan setiap anggota |
-| [PENGUJIAN.md](docs/PENGUJIAN.md) | Skenario pengujian aplikasi |
-| [GITHUB.md](docs/GITHUB.md) | Panduan kolaborasi menggunakan GitHub |
-| [PENGUMPULAN.md](docs/PENGUMPULAN.md) | Panduan luaran UAS |
+### DIAGRAM.md – Dokumentasi Diagram UML
+
+[**Lihat Dokumentasi Diagram TRAVENA →**](docs/DIAGRAM.md)
+
+File ini mencakup dokumentasi diagram berdasarkan tahapan Object Oriented Analysis (OOA) dan Object Oriented Design (OOD), meliputi:
+
+| No. | Diagram | Keterangan |
+|---|---|---|
+| 1 | Use Case Diagram | Menggambarkan interaksi aktor dengan sistem. |
+| 2 | Conceptual Class Diagram | Menggambarkan struktur dan hubungan kelas pada tahap analisis. |
+| 3 | Design Class Diagram | Menggambarkan struktur kelas pada tahap perancangan. |
+| 4 | Sequence Diagram | Menggambarkan urutan komunikasi antarobjek dalam sistem. |
+| 5 | Activity Diagram | Menggambarkan alur aktivitas dan proses sistem. |
+
+Setiap diagram dilengkapi dengan penjelasan, alur proses, serta kode Mermaid untuk membantu visualisasi dan pemahaman rancangan aplikasi.
 
 ---
 
@@ -322,4 +324,4 @@ Project ini dikembangkan untuk keperluan akademik sebagai bagian dari tugas Ujia
 
 ---
 
-**TRAVENA – Explore More, Worry Less.**
+**TRAVENA – Plan Your Adventure Better.**
