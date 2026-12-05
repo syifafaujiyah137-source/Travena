@@ -32,7 +32,7 @@ Sequence diagram menunjukkan urutan komunikasi antara aktor dan objek sistem ket
 
 ### 5.1 Sequence Diagram – Tambah dan Simpan Kunjungan
 
-![Sequence Diagram Tambah dan Simpan Kunjungan](images/sequence-tambah-simpan-kunjungan.png)
+TAMBAHSIMPANKUNJUNGAN.md
 
 Diagram ini menggambarkan interaksi Wisatawan dengan `Itinerary Panel`, `Itinerary Service`, `Trip Session`, dan `Trip Repository`.
 
@@ -68,7 +68,7 @@ end
 
 ### 5.2 Sequence Diagram – Hitung Biaya
 
-![Sequence Diagram Hitung Biaya](images/sequence-hitung-biaya.png)
+HITUNGBIAYA.md
 
 Diagram ini menggambarkan proses perhitungan anggaran melalui `Budget Panel`, `Trip Session`, `Budget Service`, dan objek pengeluaran (`Expense`).
 
@@ -104,7 +104,7 @@ Panel --> Wisatawan: Status Anggaran
 
 ### 5.3 Sequence Diagram – Cari Alternatif
 
-![Sequence Diagram Cari Alternatif](images/sequence-cari-alternatif.png)
+CARIALT.md
 
 Diagram ini menggambarkan proses pencarian alternatif destinasi melalui `Recommendation Panel` dan `Recommendation Service`.
 
