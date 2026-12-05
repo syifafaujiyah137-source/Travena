@@ -32,19 +32,19 @@ Sequence diagram menunjukkan urutan komunikasi antara aktor dan objek sistem ket
 
 ### 5.1 Sequence Diagram – Tambah dan Simpan Kunjungan
 
-![Sequence Diagram Tambah dan Simpan Kunjungan](URL_PLANTUML_SEQUENCE_KUNJUNGAN)
+![Sequence Diagram Tambah dan Simpan Kunjungan](https://www.plantuml.com/plantuml/svg/ZPB1ReCm38RlUGghfrLQNu33LEsqhHTKK7VsYBLwX10bWOgtdqbfeLCtBOV48Pz__mxPXeW-TerHaQCXAB7vm2Dej51musJPTVQhivze5LQnzV3E0IEUPEyaaoiMACBgDR8bZtw072sP5M0uHxzX1VcUAqhW5D-YfMSd9o5mQoSgnNUeFRasiBWR4ZXlbRhQXStJsL1sQNBkB7qVWSb81gZrWKNZ8Oh-8_HZl5OAJOGtr2SqS433Me6CAGasYmgZgsVqNG8Mygc333mvWnKbzNLYxldS6Qwdtt2hCpUOGS1-gJCVBVqK4MCNxcW9SgsSBiQngSN42mOsa9CTKeeaaGbqwRraZVNVDv1J61-Fp0QF_wlvCuMiLbkPv7L-0m)
 
 Diagram ini menggambarkan interaksi Wisatawan dengan `Itinerary Panel`, `Itinerary Service`, `Trip Session`, dan `Trip Repository`. Proses dimulai ketika Wisatawan memilih Tambah Kunjungan. Sistem melakukan validasi jadwal. Jika valid, data perjalanan diperbarui dan dapat disimpan melalui Trip Repository. Jika tidak valid, sistem menampilkan pesan kesalahan.
 
 ### 5.2 Sequence Diagram – Hitung Biaya
 
-![Sequence Diagram Hitung Biaya](URL_PLANTUML_SEQUENCE_ANGGARAN)
+![Sequence Diagram Hitung Biaya](https://www.plantuml.com/plantuml/svg/RP7FQiCm38VlVWhHKmlj2-HGsi9W6piCah6pvcYfLjS9jhm_Rp_5SRCLwfEmF__yITv5mI3fx8omE89xbkGxE33-e44hVO1NZYZuXTuCYhBb0Rt0uf3QZWIUqPDR0CQfkcQQm0FK52FtFZEblfbKK_XaIuNBzJLtzpsGZnDGQcDcEzXi9uNgqiGJdrcWrQEfdNmwOiMY0fj282_BbIbRiFbBoVBxa_3x_vlPgmAAmcSKQjYUIE9I55x3XmuIZsDQnlwdPGLeMEaRSHQTJKxpbcwKNiFRYA-CSNq_m8kNT898mZY0zjsHInZqGq3N_DRsCfGAf1Tq3stGnaQax6UT-Sd7x5f6GxurjwoRCIYFi2R7aOyNTqNcoLTG2qgAiFTTbxrscgVnlm)
 
 Diagram ini menggambarkan proses perhitungan anggaran melalui `Budget Panel`, `Trip Session`, `Budget Service`, dan `Expense`. Sistem mengambil data perjalanan, menghitung biaya tiket dan pengeluaran tambahan, kemudian menampilkan total biaya serta status anggaran kepada Wisatawan.
 
 ### 5.3 Sequence Diagram – Cari Alternatif
 
-![Sequence Diagram Cari Alternatif](URL_PLANTUML_SEQUENCE_ALTERNATIF)
+![Sequence Diagram Cari Alternatif](https://www.plantuml.com/plantuml/svg/ZP91IyGm48Nl-HN3dXJg7-X1Tb5Ks4jP2vw7T5g7fab9fjs_lzDkhEj5BQG4yjxxNeRias2KQN16M1p14qQ6WnEA7eLRWrP2X0zEA7X6RqPLi-KHlS3kH3OC0_b6fS53XPxS3Z1TTxzgtodER6bLvxqn6mOU7gyP9LJi-1DUqNVTf0UDhYfIIv5yOhEA5dNEA06_ki-Kxgp6kT0L89770cPEB0MCsM_ftcJVZuWNNZ9kCKPJuOY-OQqFDSL43QC1_RQ0xyhFsEfGRwQuEAOuoMh8bLM-NRU46eUHNQ-NUyF43axKXtLO2YUN26ebzt1eSAln1_qOKl3TVuWLfOsRNKesU_tfkxW0)
 
 Diagram ini menggambarkan proses pencarian destinasi alternatif melalui `Recommendation Panel` dan `Recommendation Service`. Sistem menyaring katalog berdasarkan preferensi Wisatawan dan menampilkan daftar alternatif yang sesuai. Jika tidak ditemukan kandidat, sistem menampilkan pesan hasil kosong.
 
