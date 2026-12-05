@@ -286,7 +286,7 @@ Dokumentasi perancangan dan pemodelan sistem TRAVENA tersedia dalam folder `docs
 
 ### DIAGRAM.md – Dokumentasi Diagram UML
 
-[**Lihat Dokumentasi Diagram TRAVENA →**](docs/DIAGRAM.md)
+[**Lihat Dokumentasi Diagram TRAVENA →**](DIAGRAM.md)
 
 File ini mencakup dokumentasi diagram berdasarkan tahapan Object Oriented Analysis (OOA) dan Object Oriented Design (OOD), meliputi:
 
