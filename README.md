@@ -322,4 +322,4 @@ Project ini dikembangkan untuk keperluan akademik sebagai bagian dari tugas Ujia
 
 ---
 
-**TRAVENA – Plan Your Adventure Better.**
+**TRAVENA – Explore More, Worry Less.**
