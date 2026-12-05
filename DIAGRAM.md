@@ -119,4 +119,47 @@ Jika validasi gagal, sistem mengembalikan informasi kesalahan dan menampilkannya
 
 ## 4.2 Sequence Diagram – Hitung Anggaran
 
-![Sequence Diagram Hitung Anggaran](https://www.plantuml.com/plantuml/svg/RLBDJiCm3BxdAQoTDcbz0Gve893O3MaWpcvhTM69Kn87sDlZPMtNJToIV7_-oIO9HidU6R7Y27RqbOaRWYUBNKGF5RnOoTp10tSTHcI3MG9dNrCqs4Y8y64J2lueL8VCBSOZB1vpsv70Ap
+![Sequence Diagram Hitung Anggaran](https://www.plantuml.com/plantuml/svg/RLBDJiCm3BxdAQoTDcbz0Gve893O3MaWpcvhTM69Kn87sDlZPMtNJToIV7_-oIO9HidU6R7Y27RqbOaRWYUBNKGF5RnOoTp10tSTHcI3MG9dNrCqs4Y8y64J2lueL8VCBSOZB1vpsv70ApAv1M22zwqXrWp5tgBjozlfO9h04eCR9JkAtxQXWWzdWtMIg5cmUFxjYTCP7SvcYeVgNcFW3ZpvEXyGzkZGw_jKkgBAESKM5dVeQ-kWLJtq53-LpqehX6fqkq7rpdhbZboUcGwrAhz1rsI7GijQbMaCNyz5A-D2w26HMEolt61oKjEXHJML8EYsRLokb34-LrUvR1tQAo_YripSBjHFNJZk3zf8RV688FQWoxfjx5_f_lmRaWwz2FJ_I4w0uuWdqJY-OQtPU_qOPLYAN7QchQ7lhJiLKvfS5-_rpDnij16j-0y)
+
+**Penjelasan:**
+
+Sequence Diagram ini menggambarkan proses perhitungan anggaran perjalanan. Wisatawan membuka halaman Anggaran, kemudian Budget Panel mengambil informasi perjalanan dan pengeluaran yang tersimpan.
+
+Data tersebut diteruskan kepada BudgetService untuk dihitung. Sistem menghitung biaya tiket dan seluruh pengeluaran tambahan dengan memanggil method `totalIdr()` pada setiap objek Expense.
+
+Setelah seluruh biaya dijumlahkan, BudgetService menghitung sisa anggaran dan menentukan status anggaran. Hasil perhitungan kemudian ditampilkan kepada wisatawan melalui Budget Panel.
+
+## 4.3 Sequence Diagram – Cari Alternatif Destinasi
+
+![Sequence Diagram Cari Alternatif Destinasi](https://www.plantuml.com/plantuml/svg/XLFBJWCn3BpdAwoUgDJ-G0y8L2w82-8XpkwkDvZDeoHEKVyUPzjj2nIuH4uodXbFTg-oO9BYdH4MH_18xuL2Gt33Q1DwcCCI4yEr4qe1XJkueImSCBF18Z4Klw9ai96Ou8Kp2dvWCAjOGejf2vC7QgBtf3lX6E0U0xa9O8RdMzF482cwxw17IXjkQ43jQuKwHqszpJ2vKnKNxT7A05tkJWq5dKMLdnAlXujQc8Ctc5-gDYp0asV7hz2Ny5Q2rPij1WiwgDRMbhCjGTbBhqSz2jceqRIwMIakmojgfr6WmlU-jGV7w3QKBvgTnnc8Ufh1XZFB3DQ9EaerzwaP6vMZ-bQ20PGlfcROpx-GjzZf0q8x1b7Tls7xWUwKQ9_CRW2BViNkHwSPGTy51EkiGx8db4T4ntN0t_CusrHzK5FGSStod7sDxHXT1oqB-HgyWGFDV7oM_ImdS2rAAgBW-XoAExxb0WJzcbqLJjJ7uRFJ-Sbb0k4MUy0MJyZ-KEnZZi7-fxAchEjPQjKsLxhe7_W9)
+
+**Penjelasan:**
+
+Sequence Diagram ini menjelaskan interaksi ketika wisatawan mencari alternatif destinasi. Wisatawan memilih kunjungan yang ingin diganti dan menentukan kategori serta batas harga tiket.
+
+Recommendation Panel meneruskan permintaan kepada RecommendationService. Service mengambil daftar kunjungan dari Trip dan data destinasi dari katalog. Selanjutnya, sistem menyaring destinasi berdasarkan preferensi wisatawan serta mengecualikan destinasi yang sudah dijadwalkan.
+
+Jika terdapat destinasi yang sesuai, daftar alternatif dikembalikan dan ditampilkan kepada wisatawan. Jika tidak ada hasil yang sesuai, sistem menampilkan informasi bahwa alternatif tidak ditemukan.
+
+---
+
+# 5. Keterkaitan Antar Diagram
+
+Seluruh diagram di atas dibuat agar saling berhubungan dan menggambarkan sistem Travena secara konsisten.
+
+| Diagram | Tujuan |
+|---|---|
+| Use Case Diagram | Menggambarkan fitur yang dapat digunakan wisatawan. |
+| Conceptual Class Diagram | Menggambarkan objek utama dan hubungan konsep dalam sistem. |
+| Design Class Diagram | Menggambarkan rancangan kelas untuk implementasi program. |
+| Activity Diagram Validasi | Menggambarkan alur penambahan dan validasi kunjungan. |
+| Activity Diagram Alternatif | Menggambarkan alur pencarian destinasi pengganti. |
+| Sequence Diagram Kunjungan | Menggambarkan komunikasi objek saat menambahkan dan menyimpan kunjungan. |
+| Sequence Diagram Anggaran | Menggambarkan komunikasi objek saat menghitung biaya perjalanan. |
+| Sequence Diagram Alternatif | Menggambarkan komunikasi objek saat mencari alternatif destinasi. |
+
+Use Case Diagram menjadi dasar dalam menentukan fungsi aplikasi. Conceptual Class Diagram menggambarkan objek bisnis yang dibutuhkan, kemudian dikembangkan menjadi Design Class Diagram yang lebih teknis.
+
+Activity Diagram menjelaskan alur proses dari sisi aktivitas pengguna dan sistem, sedangkan Sequence Diagram menjelaskan komunikasi antarobjek dalam menjalankan proses tersebut.
+
+Dengan demikian, seluruh diagram menjadi satu kesatuan dokumentasi analisis dan perancangan aplikasi TRAVENA.
