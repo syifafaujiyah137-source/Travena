@@ -1,53 +1,122 @@
-# Diagram Travena – Smart Travel Planner and Budget Management
+# UML DIAGRAM – TRAVENA
 
-Dokumentasi ini berisi diagram analisis dan perancangan sistem Travena. Diagram digunakan untuk menjelaskan interaksi pengguna, struktur kelas, alur aktivitas, dan komunikasi antarobjek pada fitur utama aplikasi.
+## 1. Pendahuluan
 
-## 1. Use Case Diagram
+Dokumen ini berisi kumpulan diagram UML dari aplikasi **TRAVENA (Smart Travel Planner and Budget Management)**. Diagram dibuat untuk menggambarkan kebutuhan sistem, struktur kelas, alur aktivitas, serta interaksi antarobjek dalam menjalankan fitur aplikasi.
 
-![Use Case Diagram](https://www.plantuml.com/plantuml/svg/NP3BYW9134NtzHMXzox6nrxjZOCRyK5lPXFQM1EiJaagvJ28_purqWsDkmFtS6_8CXcgvIwuG1S3Yw3ilmtEhDGQHt7OMbIe6ave-8DI0IPet7-CuWD1TUXA1HmLxnHW5r24j8A7WvoenLICBOKO43wDIuJw--eurHyZvS3T3GNAHePrlkANlDlJaRrXo-9X9TwZzZUTwjd8g54PzdID7SaP4_VA_5rP1ICLDBxqni8zNGEJoUk-7gO3p0QO3x1mop9G7lW7)
+Travena merupakan aplikasi desktop berbasis Java yang membantu pengguna merencanakan perjalanan, mengatur jadwal kunjungan, menghitung anggaran, serta memperoleh rekomendasi destinasi dan alternatif tempat wisata.
 
-Aktor utama pada sistem adalah **Wisatawan**. Wisatawan dapat mengelola itinerary, menyimpan atau membuka itinerary, menghitung anggaran, mencari rekomendasi destinasi, dan mencari alternatif destinasi.
+Diagram dalam dokumen ini dibagi menjadi dua bagian utama:
 
-## 2. Class Diagram
+- **Object-Oriented Analysis (OOA):** menggambarkan kebutuhan sistem dan konsep objek berdasarkan permasalahan yang ada.
+- **Object-Oriented Design (OOD):** menggambarkan rancangan kelas dan interaksi objek yang digunakan untuk membangun sistem.
 
-![Class Diagram](https://www.plantuml.com/plantuml/svg/VLDDJ-Gm3BttLrXpOa2jTky8eLr0Gbg95HzxDubdY4ZJahWZHdpyTknqMjeTnAL9RR_dvpxtD356xcfV68yfmMrqBRmKKC8DHnVMuAo-_769t_-vvFWTDdga0evsjuDbJXTlEufSrdESKM8Na5qJm7xUCsDZq9yX4rXvZ95RLnDaJVCG1JiscBBkI_qjTEicRi7iBXhqZUJPcKVYInk52UyJHpGCFUNvSqiXqOpEuprv7PCRHYym6LHvHXqNxfdi39dRODrq8RVv1diN7Ez3s-WCPMG9BZ0yTHZOyVOxfalv5XGnRcyeRWIkT4TW8iduwgRKww51j3QRCuG6Yb-TNHFFyUXDvuL2QdVfhgwbomYw9jFKjVYIZPY1uv0QLaDxUwQefcreiZ4o9CKL2b05NLFRY3mrB_CatD11taXnf5rgQEM4TVHx2LUjTaS_okfNPe-iXB_83s2TQDEOr6VYnSy579ObB7vKrU6YtzsYt-2oF9ckMZ7OTVmgzLFlvvc9iyL_EevVg-ehWSMUXrLrqbiqjqR30_VNtryhfg9FfK3-xWy)
+---
 
-Class diagram menggambarkan struktur kelas utama, atribut, operasi, serta hubungan antarkelas. Kelas yang digunakan meliputi `Trip`, `Visit`, `Destination`, `Expense`, `FixedExpense`, `UnitExpense`, `ItineraryService`, `BudgetService`, `RecommendationService`, `TripRepository`, dan `LocalTripRepository`.
+# 2. Object-Oriented Analysis (OOA)
 
-## 3. Activity Diagram – Validasi Jadwal Kunjungan
+## 2.1 Use Case Diagram
 
-![Activity Diagram Validasi Jadwal](https://www.plantuml.com/plantuml/svg/XP6zQWCn48HxFSMMvy8lu0F7HIf3810t1ZTpQEtRwCT2FvYyVLOsXBWvLxjej3FVIhjIaMiBtjmRi_b0QSuXakLI9QB8-E-m8buky6Ir_qOOZPnfU8T7eCongrIpfAwVebwWq3o42a_iMz3gkK3ULbHdZZGSiJBKBVQmDxMTr2DVtIacMD2CBFJJFGi2deTeSq18uZkKnXSjJgqzPiInov-S9uYJFsHKj0SpqNgzfOMbY7rX6WvYuUvPNnAIYebpctg2Pkak_Mc8evMpUHvOPbj4Uq7sI2lrcinEU_stNm)
+![Use Case Diagram Travena](https://www.plantuml.com/plantuml/svg/NP3BYW9134NtzHMXzox6nrxjZOCRyK5lPXFQM1EiJaagvJ28_purqWsDkmFtS6_8CXcgvIwuG1S3Yw3ilmtEhDGQHt7OMbIe6ave-8DI0IPet7-CuWD1TUXA1HmLxnHW5r24j8A7WvoenLICBOKO43wDIuJw--eurHyZvS3T3GNAHePrlkANlDlJaRrXo-9X9TwZzZUTwjd8g54PzdID7SaP4_VA_5rP1ICLDBxqni8zNGEJoUk-7gO3p0QO3x1mop9G7lW7)
 
-Activity diagram ini menjelaskan proses penambahan kunjungan. Sistem memeriksa apakah tanggal kunjungan berada dalam rentang perjalanan dan apakah waktu mulai lebih awal daripada waktu selesai. Setelah itu, sistem memeriksa bentrok jadwal pada hari yang sama. Jika valid, perubahan disimpan ke sesi perjalanan; jika tidak, sistem menampilkan alasan kesalahan dan pengguna dapat memperbaiki input.
+**Penjelasan:**
 
-## 4. Activity Diagram – Mencari Alternatif Destinasi
+Use Case Diagram menggambarkan hubungan antara aktor dengan fungsi-fungsi yang tersedia pada aplikasi Travena. Sistem memiliki satu aktor utama, yaitu **Wisatawan**, yang menggunakan aplikasi untuk mengelola rencana perjalanannya.
 
-![Activity Diagram Mencari Alternatif](https://www.plantuml.com/plantuml/svg/LP0nRWCn30HxlOBb-Gld8dQJneqBDoata4wY9LC7YKAGtuTA01jfY0Kvt2Luwegcur7Sht3hbGidoaFkGoA4lY6HD3JJCOwZMyyw6cLeYBKnUKC-eUYKO0mfvw16lNEnfScXr4W-T6L1PnjTGXbesHQVtR-KFZpIpBh3Vw4S7M-qd3tCHJnxA66Q2fItjmDf2aBB1mwErXiUEvVf-KAcqsZ3hWcb1rfkPf7_mtleLfDTK2ZNNYKQR5cRVQFkxcJQNlC3)
+Wisatawan dapat membuat perjalanan, menambahkan dan menghapus jadwal kunjungan, menyimpan atau membuka data perjalanan, mengatur anggaran, mencatat pengeluaran tambahan, melihat rekomendasi destinasi, serta mencari alternatif destinasi apabila terjadi perubahan rencana.
 
-Activity diagram ini menjelaskan proses pencarian alternatif ketika kunjungan mengalami gangguan. Pengguna memilih kunjungan yang terganggu serta menentukan kategori dan batas harga tiket. Sistem menyaring katalog berdasarkan preferensi dan destinasi yang belum terjadwal. Jika kandidat tersedia, sistem menampilkan alternatif yang telah diurutkan. Jika tidak ada kandidat, sistem menampilkan pesan bahwa hasil pencarian kosong.
+Diagram ini menjadi gambaran awal mengenai fitur yang harus disediakan oleh aplikasi.
 
-## 5. Sequence Diagram
+## 2.2 Conceptual Class Diagram
 
-Sequence diagram menunjukkan urutan komunikasi antara aktor dan objek sistem ketika suatu fitur dijalankan.
+![Conceptual Class Diagram Travena](https://www.plantuml.com/plantuml/svg/RL9DRzim3BtxLmWv5aZGNNie-eLXGp6iG0hipCIimaYM38bgq0xxxwCSMnA2NaphyVdfyT5taI5m6cp7n1RLetTx73c1LOyMObHF13h0e5u3lAE3BXfo8sHad_ltp85sYV7dthijVQAwRYYM7FB7YCe7FlYc4G_G-nCvhTx0HkmcBVM78Z2SmAc_dL8E1f1o57Dm-1t0wUxVJ7p1S0GBhc5MI00MiWRxArcWUjoYnJW1rXk8LEIUapicfsUrcIrl9p2S5f7fK2KaDqwnI3nXP78YMWmLfDwdb056xKD-FK3Gy4e6MGuzHXDeR3pTPnDXjhIJMEA2P8kUmJuGVEI0egJMzCx62b0ZSnfjAfBdp0gMWqP7yGAQib_CRaMuNjyoooK1tp2WcsDOflqEx_BaPP0VxUHZeDo376NT_-hRIgtNQdMzsLojsdNVg067NGBk6Z2phogzhdDYaoL3NGLdrdfzEtrODvVPJfzvTAcVvQMKjJJI1RlmqKO-QUzbElvYIYbDSXCL7ISZoJRuPdDxQVO8FQaU8WGLq7X1-loVtKcLpVq7)
 
-### 5.1 Sequence Diagram – Tambah dan Simpan Kunjungan
+**Penjelasan:**
 
-![Sequence Diagram Tambah dan Simpan Kunjungan](https://www.plantuml.com/plantuml/svg/ZPB1ReCm38RlUGghfrLQNu33LEsqhHTKK7VsYBLwX10bWOgtdqbfeLCtBOV48Pz__mxPXeW-TerHaQCXAB7vm2Dej51musJPTVQhivze5LQnzV3E0IEUPEyaaoiMACBgDR8bZtw072sP5M0uHxzX1VcUAqhW5D-YfMSd9o5mQoSgnNUeFRasiBWR4ZXlbRhQXStJsL1sQNBkB7qVWSb81gZrWKNZ8Oh-8_HZl5OAJOGtr2SqS433Me6CAGasYmgZgsVqNG8Mygc333mvWnKbzNLYxldS6Qwdtt2hCpUOGS1-gJCVBVqK4MCNxcW9SgsSBiQngSN42mOsa9CTKeeaaGbqwRraZVNVDv1J61-Fp0QF_wlvCuMiLbkPv7L-0m)
+Conceptual Class Diagram menggambarkan objek-objek utama yang terdapat dalam sistem Travena beserta hubungan antarobjeknya. Diagram ini berfokus pada konsep bisnis dan informasi yang dikelola oleh aplikasi, bukan pada detail teknis pemrograman.
 
-Diagram ini menggambarkan interaksi Wisatawan dengan `Itinerary Panel`, `Itinerary Service`, `Trip Session`, dan `Trip Repository`. Proses dimulai ketika Wisatawan memilih Tambah Kunjungan. Sistem melakukan validasi jadwal. Jika valid, data perjalanan diperbarui dan dapat disimpan melalui Trip Repository. Jika tidak valid, sistem menampilkan pesan kesalahan.
+Kelas-kelas yang digunakan terdiri dari:
 
-### 5.2 Sequence Diagram – Hitung Biaya
+1. **Wisatawan:** pengguna yang membuat dan mengelola perjalanan.
+2. **Perjalanan:** menyimpan informasi rencana perjalanan, seperti nama, tanggal, dan lokasi.
+3. **Kunjungan:** menyimpan jadwal kunjungan wisatawan ke suatu destinasi.
+4. **Destinasi:** menyimpan informasi tempat wisata, kategori, lokasi, dan harga tiket.
+5. **Anggaran:** mengelola batas anggaran, total biaya, sisa anggaran, dan status anggaran.
+6. **Pengeluaran:** mencatat biaya tambahan selama perjalanan.
+7. **Preferensi:** menyimpan kategori destinasi dan batas harga yang menjadi dasar rekomendasi.
 
-![Sequence Diagram Hitung Biaya](https://www.plantuml.com/plantuml/svg/RP7FQiCm38VlVWhHKmlj2-HGsi9W6piCah6pvcYfLjS9jhm_Rp_5SRCLwfEmF__yITv5mI3fx8omE89xbkGxE33-e44hVO1NZYZuXTuCYhBb0Rt0uf3QZWIUqPDR0CQfkcQQm0FK52FtFZEblfbKK_XaIuNBzJLtzpsGZnDGQcDcEzXi9uNgqiGJdrcWrQEfdNmwOiMY0fj282_BbIbRiFbBoVBxa_3x_vlPgmAAmcSKQjYUIE9I55x3XmuIZsDQnlwdPGLeMEaRSHQTJKxpbcwKNiFRYA-CSNq_m8kNT898mZY0zjsHInZqGq3N_DRsCfGAf1Tq3stGnaQax6UT-Sd7x5f6GxurjwoRCIYFi2R7aOyNTqNcoLTG2qgAiFTTbxrscgVnlm)
+Hubungan antarkelas menunjukkan bahwa satu wisatawan dapat membuat beberapa perjalanan. Setiap perjalanan memiliki beberapa kunjungan dan satu anggaran. Anggaran dapat mencatat beberapa pengeluaran, sedangkan preferensi wisatawan digunakan sebagai dasar pencarian rekomendasi destinasi.
 
-Diagram ini menggambarkan proses perhitungan anggaran melalui `Budget Panel`, `Trip Session`, `Budget Service`, dan `Expense`. Sistem mengambil data perjalanan, menghitung biaya tiket dan pengeluaran tambahan, kemudian menampilkan total biaya serta status anggaran kepada Wisatawan.
+---
 
-### 5.3 Sequence Diagram – Cari Alternatif
+# 3. Object-Oriented Design (OOD)
 
-![Sequence Diagram Cari Alternatif](https://www.plantuml.com/plantuml/svg/ZP91IyGm48Nl-HN3dXJg7-X1Tb5Ks4jP2vw7T5g7fab9fjs_lzDkhEj5BQG4yjxxNeRias2KQN16M1p14qQ6WnEA7eLRWrP2X0zEA7X6RqPLi-KHlS3kH3OC0_b6fS53XPxS3Z1TTxzgtodER6bLvxqn6mOU7gyP9LJi-1DUqNVTf0UDhYfIIv5yOhEA5dNEA06_ki-Kxgp6kT0L89770cPEB0MCsM_ftcJVZuWNNZ9kCKPJuOY-OQqFDSL43QC1_RQ0xyhFsEfGRwQuEAOuoMh8bLM-NRU46eUHNQ-NUyF43axKXtLO2YUN26ebzt1eSAln1_qOKl3TVuWLfOsRNKesU_tfkxW0)
+## 3.1 Design Class Diagram
 
-Diagram ini menggambarkan proses pencarian destinasi alternatif melalui `Recommendation Panel` dan `Recommendation Service`. Sistem menyaring katalog berdasarkan preferensi Wisatawan dan menampilkan daftar alternatif yang sesuai. Jika tidak ditemukan kandidat, sistem menampilkan pesan hasil kosong.
+![Design Class Diagram Travena](https://www.plantuml.com/plantuml/svg/VLDDJ-Gm3BttLrXpOa2jTky8eLr0Gbg95HzxDubdY4ZJahWZHdpyTknqMjeTnAL9RR_dvpxtD356xcfV68yfmMrqBRmKKC8DHnVMuAo-_769t_-vvFWTDdga0evsjuDbJXTlEufSrdESKM8Na5qJm7xUCsDZq9yX4rXvZ95RLnDaJVCG1JiscBBkI_qjTEicRi7iBXhqZUJPcKVYInk52UyJHpGCFUNvSqiXqOpEuprv7PCRHYym6LHvHXqNxfdi39dRODrq8RVv1diN7Ez3s-WCPMG9BZ0yTHZOyVOxfalv5XGnRcyeRWIkT4TW8iduwgRKww51j3QRCuG6Yb-TNHFFyUXDvuL2QdVfhgwbomYw9jFKjVYIZPY1uv0QLaDxUwQefcreiZ4o9CKL2b05NLFRY3mrB_CatD11taXnf5rgQEM4TVHx2LUjTaS_okfNPe-iXB_83s2TQDEOr6VYnSy579ObB7vKrU6YtzsYt-2oF9ckMZ7OTVmgzLFlvvc9iyL_EevVg-ehWSMUXrLrqbiqjqR30_VNtryhfg9FfK3-xWy)
 
-## 6. Kesimpulan
+**Penjelasan:**
 
-Ketujuh diagram di atas saling melengkapi dalam menjelaskan sistem Travena. Use Case Diagram menunjukkan fungsi yang dapat digunakan Wisatawan, Class Diagram menjelaskan struktur kelas, Activity Diagram menggambarkan alur proses dan validasi, sedangkan Sequence Diagram menjelaskan urutan komunikasi antaraktor dan objek pada fitur tambah dan simpan kunjungan, hitung biaya, serta cari alternatif destinasi.
+Design Class Diagram merupakan pengembangan dari Conceptual Class Diagram ke bentuk rancangan yang lebih teknis. Diagram ini menunjukkan kelas yang digunakan dalam implementasi aplikasi, termasuk atribut, method, interface, abstract class, serta hubungan antarkelas.
+
+Beberapa kelas utama dalam rancangan ini adalah:
+
+- **Trip:** mengelola data perjalanan dan daftar kunjungan.
+- **Visit:** menyimpan informasi destinasi, tanggal, serta waktu kunjungan.
+- **Destination:** menyimpan informasi destinasi wisata.
+- **Expense:** abstract class yang menjadi induk jenis pengeluaran.
+- **FixedExpense:** menangani pengeluaran dengan nominal tetap.
+- **UnitExpense:** menangani pengeluaran berdasarkan harga dan jumlah.
+- **ItineraryService:** menangani proses pembuatan perjalanan dan pengelolaan kunjungan.
+- **BudgetService:** menghitung total biaya dan ringkasan anggaran.
+- **RecommendationService:** menangani rekomendasi dan pencarian alternatif destinasi.
+- **TripRepository:** interface untuk proses penyimpanan dan pencarian perjalanan.
+- **LocalTripRepository:** implementasi penyimpanan perjalanan menggunakan direktori lokal.
+
+Diagram ini memperlihatkan pemisahan tanggung jawab antarkelas agar setiap bagian sistem dapat menjalankan fungsi sesuai tugasnya.
+
+## 3.2 Activity Diagram – Validasi dan Penambahan Kunjungan
+
+![Activity Diagram Validasi Kunjungan](https://www.plantuml.com/plantuml/svg/XP6zQWCn48HxFSMMvy8lu0F7HIf3810t1ZTpQEtRwCT2FvYyVLOsXBWvLxjej3FVIhjIaMiBtjmRi_b0QSuXakLI9QB8-E-m8buky6Ir_qOOZPnfU8T7eCongrIpfAwVebwWq3o42a_iMz3gkK3ULbHdZZGSiJBKBVQmDxMTr2DVtIacMD2CBFJJFGi2deTeSq18uZkKnXSjJgqzPiInov-S9uYJFsHKj0SpqNgzfOMbY7rX6WvYuUvPNnAIYebpctg2Pkak_Mc8evMpUHvOPbj4Uq7sI2lrcinEU_stNm)
+
+**Penjelasan:**
+
+Activity Diagram ini menggambarkan proses penambahan jadwal kunjungan pada suatu perjalanan. Proses dimulai ketika wisatawan memasukkan destinasi, tanggal, waktu mulai, dan waktu selesai.
+
+Sistem kemudian melakukan validasi untuk memastikan tanggal kunjungan masih berada dalam rentang tanggal perjalanan dan waktu mulai lebih awal daripada waktu selesai. Setelah itu, sistem memeriksa apakah terdapat jadwal lain yang bertabrakan pada hari yang sama.
+
+Jika data tidak memenuhi ketentuan, sistem menampilkan pesan kesalahan dan wisatawan dapat memperbaiki data. Jika seluruh validasi berhasil, kunjungan ditambahkan ke dalam data perjalanan.
+
+## 3.3 Activity Diagram – Pencarian Alternatif Destinasi
+
+![Activity Diagram Alternatif Destinasi](https://www.plantuml.com/plantuml/svg/LP0nRWCn30HxlOBb-Gld8dQJneqBDoata4wY9LC7YKAGtuTA01jfY0Kvt2Luwegcur7Sht3hbGidoaFkGoA4lY6HD3JJCOwZMyyw6cLeYBKnUKC-eUYKO0mfvw16lNEnfScXr4W-T6L1PnjTGXbesHQVtR-KFZpIpBh3Vw4S7M-qd3tCHJnxA66Q2fItjmDf2aBB1mwErXiUEvVf-KAcqsZ3hWcb1rfkPf7_mtleLfDTK2ZNNYKQR5cRVQFkxcJQNlC3)
+
+**Penjelasan:**
+
+Activity Diagram ini menggambarkan proses pencarian alternatif destinasi ketika wisatawan ingin mengganti suatu kunjungan. Wisatawan memilih kunjungan yang terganggu, kemudian menentukan kategori destinasi dan batas harga tiket.
+
+Sistem melakukan penyaringan berdasarkan kategori dan batas harga yang telah ditentukan. Destinasi yang sudah terdapat dalam jadwal perjalanan juga dikecualikan agar tidak muncul sebagai alternatif.
+
+Jika ditemukan destinasi yang sesuai, sistem menampilkan daftar alternatif yang telah diurutkan. Jika tidak ditemukan, sistem menampilkan informasi bahwa alternatif destinasi belum tersedia.
+
+---
+
+# 4. Sequence Diagram
+
+Sequence Diagram digunakan untuk menggambarkan urutan komunikasi antara aktor, antarmuka, service, dan objek lain ketika suatu fitur dijalankan.
+
+## 4.1 Sequence Diagram – Tambah dan Simpan Kunjungan
+
+![Sequence Diagram Tambah dan Simpan Kunjungan](https://www.plantuml.com/plantuml/svg/XLFBJiCm4BpxArOzKOd-00V4WGlYWcY1ywPUKXF72VQwg7_FsA4ljH8NP-sPtPrPEmz9EMhklL6dNcWftrd2MkZHSHkvfmMjk6zuGvO3BLq_ulESmrSEBGV3MOUG-qQYuRKEaJvSOkKVGCsGW-MuezcJkY2nX2ySnC-84xqzcVKGD0x-15zAtBgrLC9VR2H068gieXihK09ZqQJX9DFvgun3ScY_guooDGSXjBX7DxgZNaBhagEIIzt1mYMnywxRkpvQ1GJ2doomsDftbDCRXO9RsfPuRlOug4KPU1L8DtDJzukp6fO_CVuJCIVfHzQMlRCCvSgXRTdNg_ZXJhDXhvEVogc0WjjH8sMudI6wLAJLMWTkrGRE5Md55LatIcmuPdTQQ3-d3JHvT8er06CQKHa_qCHRgREP0wbdXqIyESs9HWcx-g1WV4e6uNWTLUZeV17Q3U7JnHvzZ7XSU_KyEPsSOv-lcJxNsl9-VEmv_Tzsb5IQO_My0Ls2DGzOyB_y0W)
+
+**Penjelasan:**
+
+Sequence Diagram ini menjelaskan interaksi ketika wisatawan menambahkan jadwal kunjungan. Wisatawan mengisi data melalui Itinerary Panel, kemudian sistem meneruskan data ke ItineraryService untuk diperiksa.
+
+ItineraryService melakukan validasi terhadap tanggal dan waktu kunjungan. Apabila data valid dan tidak terjadi bentrok jadwal, data kunjungan ditambahkan ke dalam Trip. Setelah itu, TripRepository digunakan untuk menyimpan perubahan perjalanan.
+
+Jika validasi gagal, sistem mengembalikan informasi kesalahan dan menampilkannya kepada wisatawan.
+
+## 4.2 Sequence Diagram – Hitung Anggaran
+
+![Sequence Diagram Hitung Anggaran](https://www.plantuml.com/plantuml/svg/RLBDJiCm3BxdAQoTDcbz0Gve893O3MaWpcvhTM69Kn87sDlZPMtNJToIV7_-oIO9HidU6R7Y27RqbOaRWYUBNKGF5RnOoTp10tSTHcI3MG9dNrCqs4Y8y64J2lueL8VCBSOZB1vpsv70Ap
