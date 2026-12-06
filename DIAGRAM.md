@@ -17,7 +17,7 @@ Diagram dalam dokumen ini dibagi menjadi dua bagian utama:
 
 ## 2.1 Use Case Diagram
 
-![Use Case Diagram Travena](https://www.plantuml.com/plantuml/svg/NP3BYW9134NtzHMXzox6nrxjZOCRyK5lPXFQM1EiJaagvJ28_purqWsDkmFtS6_8CXcgvIwuG1S3Yw3ilmtEhDGQHt7OMbIe6ave-8DI0IPet7-CuWD1TUXA1HmLxnHW5r24j8A7WvoenLICBOKO43wDIuJw--eurHyZvS3T3GNAHePrlkANlDlJaRrXo-9X9TwZzZUTwjd8g54PzdID7SaP4_VA_5rP1ICLDBxqni8zNGEJoUk-7gO3p0QO3x1mop9G7lW7)
+[![Use Case Diagram Travena](./use-case.svg)](./use-case.svg)
 
 **Penjelasan:**
 
@@ -29,7 +29,7 @@ Diagram ini menjadi gambaran awal mengenai fitur yang harus disediakan oleh apli
 
 ## 2.2 Conceptual Class Diagram
 
-![Conceptual Class Diagram Travena](https://www.plantuml.com/plantuml/svg/RL9DRzim3BtxLmWv5aZGNNie-eLXGp6iG0hipCIimaYM38bgq0xxxwCSMnA2NaphyVdfyT5taI5m6cp7n1RLetTx73c1LOyMObHF13h0e5u3lAE3BXfo8sHad_ltp85sYV7dthijVQAwRYYM7FB7YCe7FlYc4G_G-nCvhTx0HkmcBVM78Z2SmAc_dL8E1f1o57Dm-1t0wUxVJ7p1S0GBhc5MI00MiWRxArcWUjoYnJW1rXk8LEIUapicfsUrcIrl9p2S5f7fK2KaDqwnI3nXP78YMWmLfDwdb056xKD-FK3Gy4e6MGuzHXDeR3pTPnDXjhIJMEA2P8kUmJuGVEI0egJMzCx62b0ZSnfjAfBdp0gMWqP7yGAQib_CRaMuNjyoooK1tp2WcsDOflqEx_BaPP0VxUHZeDo376NT_-hRIgtNQdMzsLojsdNVg067NGBk6Z2phogzhdDYaoL3NGLdrdfzEtrODvVPJfzvTAcVvQMKjJJI1RlmqKO-QUzbElvYIYbDSXCL7ISZoJRuPdDxQVO8FQaU8WGLq7X1-loVtKcLpVq7)
+[![Conceptual Class Diagram Travena](./conceptual-class.svg)](./conceptual-class.svg)
 
 **Penjelasan:**
 
@@ -53,7 +53,7 @@ Hubungan antarkelas menunjukkan bahwa satu wisatawan dapat membuat beberapa perj
 
 ## 3.1 Design Class Diagram
 
-![Design Class Diagram Travena](https://www.plantuml.com/plantuml/svg/VLDDJ-Gm3BttLrXpOa2jTky8eLr0Gbg95HzxDubdY4ZJahWZHdpyTknqMjeTnAL9RR_dvpxtD356xcfV68yfmMrqBRmKKC8DHnVMuAo-_769t_-vvFWTDdga0evsjuDbJXTlEufSrdESKM8Na5qJm7xUCsDZq9yX4rXvZ95RLnDaJVCG1JiscBBkI_qjTEicRi7iBXhqZUJPcKVYInk52UyJHpGCFUNvSqiXqOpEuprv7PCRHYym6LHvHXqNxfdi39dRODrq8RVv1diN7Ez3s-WCPMG9BZ0yTHZOyVOxfalv5XGnRcyeRWIkT4TW8iduwgRKww51j3QRCuG6Yb-TNHFFyUXDvuL2QdVfhgwbomYw9jFKjVYIZPY1uv0QLaDxUwQefcreiZ4o9CKL2b05NLFRY3mrB_CatD11taXnf5rgQEM4TVHx2LUjTaS_okfNPe-iXB_83s2TQDEOr6VYnSy579ObB7vKrU6YtzsYt-2oF9ckMZ7OTVmgzLFlvvc9iyL_EevVg-ehWSMUXrLrqbiqjqR30_VNtryhfg9FfK3-xWy)
+[![Design Class Diagram Travena](./design-class.svg)](./design-class.svg)
 
 **Penjelasan:**
 
@@ -77,7 +77,7 @@ Diagram ini memperlihatkan pemisahan tanggung jawab antarkelas agar setiap bagia
 
 ## 3.2 Activity Diagram – Validasi dan Penambahan Kunjungan
 
-![Activity Diagram Validasi Kunjungan](https://www.plantuml.com/plantuml/svg/XP6zQWCn48HxFSMMvy8lu0F7HIf3810t1ZTpQEtRwCT2FvYyVLOsXBWvLxjej3FVIhjIaMiBtjmRi_b0QSuXakLI9QB8-E-m8buky6Ir_qOOZPnfU8T7eCongrIpfAwVebwWq3o42a_iMz3gkK3ULbHdZZGSiJBKBVQmDxMTr2DVtIacMD2CBFJJFGi2deTeSq18uZkKnXSjJgqzPiInov-S9uYJFsHKj0SpqNgzfOMbY7rX6WvYuUvPNnAIYebpctg2Pkak_Mc8evMpUHvOPbj4Uq7sI2lrcinEU_stNm)
+[![Activity Diagram Validasi Kunjungan](./activity-itinerary.svg)](./activity-itinerary.svg)
 
 **Penjelasan:**
 
@@ -89,7 +89,7 @@ Jika data tidak memenuhi ketentuan, sistem menampilkan pesan kesalahan dan wisat
 
 ## 3.3 Activity Diagram – Pencarian Alternatif Destinasi
 
-![Activity Diagram Alternatif Destinasi](https://www.plantuml.com/plantuml/svg/LP0nRWCn30HxlOBb-Gld8dQJneqBDoata4wY9LC7YKAGtuTA01jfY0Kvt2Luwegcur7Sht3hbGidoaFkGoA4lY6HD3JJCOwZMyyw6cLeYBKnUKC-eUYKO0mfvw16lNEnfScXr4W-T6L1PnjTGXbesHQVtR-KFZpIpBh3Vw4S7M-qd3tCHJnxA66Q2fItjmDf2aBB1mwErXiUEvVf-KAcqsZ3hWcb1rfkPf7_mtleLfDTK2ZNNYKQR5cRVQFkxcJQNlC3)
+[![Activity Diagram Alternatif Destinasi](./activity-alternative.svg)](./activity-alternative.svg)
 
 **Penjelasan:**
 
@@ -107,7 +107,7 @@ Sequence Diagram digunakan untuk menggambarkan urutan komunikasi antara aktor, a
 
 ## 4.1 Sequence Diagram – Tambah dan Simpan Kunjungan
 
-![Sequence Diagram Tambah dan Simpan Kunjungan](https://www.plantuml.com/plantuml/svg/XLFBJiCm4BpxArOzKOd-00V4WGlYWcY1ywPUKXF72VQwg7_FsA4ljH8NP-sPtPrPEmz9EMhklL6dNcWftrd2MkZHSHkvfmMjk6zuGvO3BLq_ulESmrSEBGV3MOUG-qQYuRKEaJvSOkKVGCsGW-MuezcJkY2nX2ySnC-84xqzcVKGD0x-15zAtBgrLC9VR2H068gieXihK09ZqQJX9DFvgun3ScY_guooDGSXjBX7DxgZNaBhagEIIzt1mYMnywxRkpvQ1GJ2doomsDftbDCRXO9RsfPuRlOug4KPU1L8DtDJzukp6fO_CVuJCIVfHzQMlRCCvSgXRTdNg_ZXJhDXhvEVogc0WjjH8sMudI6wLAJLMWTkrGRE5Md55LatIcmuPdTQQ3-d3JHvT8er06CQKHa_qCHRgREP0wbdXqIyESs9HWcx-g1WV4e6uNWTLUZeV17Q3U7JnHvzZ7XSU_KyEPsSOv-lcJxNsl9-VEmv_Tzsb5IQO_My0Ls2DGzOyB_y0W)
+[![Sequence Diagram Tambah dan Simpan Kunjungan](./sequence-itinerary.svg)](./sequence-itinerary.svg)
 
 **Penjelasan:**
 
@@ -119,7 +119,7 @@ Jika validasi gagal, sistem mengembalikan informasi kesalahan dan menampilkannya
 
 ## 4.2 Sequence Diagram – Hitung Anggaran
 
-![Sequence Diagram Hitung Anggaran](https://www.plantuml.com/plantuml/svg/VLB1JiCm3BtdAwmT49Es7-2008441mJIaBXmSLlJPKlSaZY3_JrUsgxT3il9YP-Vd_Dy5mM39E-CM744A_f9n2N1eyKwe8SbF5j9NCCzrpK6PFW8k2D6WqaQJhwWO0oMqWJuj145Vv5DqIIkCEnXzf2gcWJUaSdD06CNcR9X2OqRyYiAErjI1lIn8LP9ol0HR9iJX-3u-lJN4iUkee-DEGg0vMtN26xWbNoHjWXhTEWrDGnYEe0Y3yGAzCGr-i8wg9G5MWeRBM55Pi1omda6q3lhbMjowPIw7qPBIdHbSYXqBSgsW48fug1b0Hlr0DTl6jTpOuQoKTpEHYlnUZvg6Qah_5ONOPjueqvfUzSqhUR5OZjv1JqJuh5-tJbSMDmZYDsIw3TNveHcEjqPKV_zIYIDe7kfWieyO8R4gTeCEk7BpIufwqgolekugFu3zd_wnLUWsoqf7f_6uecN_GOcxtLX1-SqFovJNWtqhNLRlMKnYznhyTLPVzx6tEb8QkW_)
+[![Sequence Diagram Hitung Anggaran](./sequence-budget.svg)](./sequence-budget.svg)
 
 **Penjelasan:**
 
@@ -131,7 +131,7 @@ Setelah seluruh biaya dijumlahkan, BudgetService menghitung sisa anggaran dan me
 
 ## 4.3 Sequence Diagram – Cari Alternatif Destinasi
 
-![Sequence Diagram Cari Alternatif Destinasi](https://www.plantuml.com/plantuml/svg/XLFBJWCn3BpdAwoUgDJ-G0y8L2w82-8XpkwkDvZDeoHEKVyUPzjj2nIuH4uodXbFTg-oO9BYdH4MH_18xuL2Gt33Q1DwcCCI4yEr4qe1XJkueImSCBF18Z4Klw9ai96Ou8Kp2dvWCAjOGejf2vC7QgBtf3lX6E0U0xa9O8RdMzF482cwxw17IXjkQ43jQuKwHqszpJ2vKnKNxT7A05tkJWq5dKMLdnAlXujQc8Ctc5-gDYp0asV7hz2Ny5Q2rPij1WiwgDRMbhCjGTbBhqSz2jceqRIwMIakmojgfr6WmlU-jGV7w3QKBvgTnnc8Ufh1XZFB3DQ9EaerzwaP6vMZ-bQ20PGlfcROpx-GjzZf0q8x1b7Tls7xWUwKQ9_CRW2BViNkHwSPGTy51EkiGx8db4T4ntN0t_CusrHzK5FGSStod7sDxHXT1oqB-HgyWGFDV7oM_ImdS2rAAgBW-XoAExxb0WJzcbqLJjJ7uRFJ-Sbb0k4MUy0MJyZ-KEnZZi7-fxAchEjPQjKsLxhe7_W9)
+[![Sequence Diagram Cari Alternatif Destinasi](./sequence-recommendation.svg)](./sequence-recommendation.svg)
 
 **Penjelasan:**
 
