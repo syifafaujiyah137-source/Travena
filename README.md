@@ -347,7 +347,7 @@ Informasi yang perlu dicatat meliputi:
 
 ## 📚 Dokumentasi
 
-Dokumentasi perancangan dan pemodelan sistem TRAVENA tersedia dalam folder `docs/`.
+Dokumentasi perancangan dan pemodelan sistem TRAVENA tersedia dalam folder `DIAGRAM.md`.
 
 ### DIAGRAM.md – Dokumentasi Diagram UML
 
